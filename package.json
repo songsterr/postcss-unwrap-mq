@@ -29,5 +29,8 @@
   "scripts": {
     "lint": "standard --fix",
     "test": "jest && npm run lint"
+  },
+  "overrides": {
+    "cross-spawn": ">=7.1.1 <8"
   }
 }
